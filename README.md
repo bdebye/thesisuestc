@@ -1,5 +1,5 @@
 # ThesisUESTC-电子科技大学毕业论文模板
-[![](https://img.shields.io/badge/license-LPPL-blue)](https://www.latex-project.org/lppl/) [![](https://img.shields.io/github/last-commit/x-magus/ThesisUESTC)](https://github.com/x-magus/ThesisUESTC/zipball/master) [![](https://img.shields.io/github/issues/x-magus/ThesisUESTC)](https://github.com/x-magus/ThesisUESTC/issues)
+[![](https://img.shields.io/badge/license-LPPL-blue)](https://www.latex-project.org/lppl/) [![](https://img.shields.io/github/last-commit/bdebye/thesisuestc)](https://github.com/bdebye/thesisuestc/zipball/master) [![](https://img.shields.io/github/issues/bdebye/thesisuestc)](https://github.com/bdebye/thesisuestc/issues)
 
 此项目提供用于排版电子科技大学毕业论文的LaTeX模板类，旨在帮助电子科技大学的毕业生高效地完成毕业论文的写作。模板提供各种方便的命令，自动化地排版论文的各个部分，使毕业论文轻易地满足学校的格式要求。为了支持更好的字体效果，模板基于XeLaTeX编写，并且放弃对CTeX的依赖，使模板更加稳定。
 
@@ -46,6 +46,8 @@ xelatex main.tex
 使用Overleaf在线编辑只需点击下方图片链接打开发布在 Overleaf Gallery 里的模版，点击 Open as Template 即可使用，在线自动编译和预览。Overleaf模板唯一的区别在于直接使用放置在项目根目录的字体文件。
 
 [<img src="https://bdebye.github.io/pic/save/logo_overleaf.png" width="300" />](https://www.overleaf.com/latex/templates/uestc-thesis-template/nwpkhtrtjhrg)
+
+如果不方便在本机配置 XeLaTeX 和宋体/黑体/Times New Roman 字体，除了 Overleaf 外，也可以[在线套用模板并编译生成 main.pdf](https://socialistic.ai/zh/skill/thesisuestc-904bdb?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)：在同一会话里给出论文题目与学位类型，即可按学校 2022 年修订规范排版并自动执行双 BibTeX 流程，生成的 `main.pdf` 会保留在工作区供下载提交或继续修改。
 
 ## 论文写作指南
 
@@ -251,6 +253,6 @@ xelatex main.tex
 
 ## 技术交流
 
-欢迎各位同学交流技术经验，如果希望使用QQ即时交流可加成电LaTeX模板交流群（926297104）。验证信息请回答问题，不要空置。如有问题还可以在项目 [Issue](https://github.com/x-magus/ThesisUESTC/issues) 模块提出，或者邮件联系作者（wangwen1192@outlook.com）。类模板完全由作者手动编写，并非由代码工具生成，相对容易修改和阅读。在此欢迎高阶的使用者分享更好的写法，提出改进的建议。
+欢迎各位同学交流技术经验，如果希望使用QQ即时交流可加成电LaTeX模板交流群（926297104）。验证信息请回答问题，不要空置。如有问题还可以在项目 [Issue](https://github.com/bdebye/thesisuestc/issues) 模块提出，或者邮件联系作者（wangwen1192@outlook.com）。类模板完全由作者手动编写，并非由代码工具生成，相对容易修改和阅读。在此欢迎高阶的使用者分享更好的写法，提出改进的建议。
 
-![](https://x-magus.github.io/pic/save/technical_contact.jpg)
+![](https://bdebye.github.io/pic/save/technical_contact.jpg)

@@ -47,8 +47,6 @@ xelatex main.tex
 
 [<img src="https://bdebye.github.io/pic/save/logo_overleaf.png" width="300" />](https://www.overleaf.com/latex/templates/uestc-thesis-template/nwpkhtrtjhrg)
 
-如果不方便在本机配置 XeLaTeX 和宋体/黑体/Times New Roman 字体，除了 Overleaf 外，也可以[在线套用模板并编译生成 main.pdf](https://socialistic.ai/zh/skill/thesisuestc-904bdb?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)：在同一会话里给出论文题目与学位类型，即可按学校 2022 年修订规范排版并自动执行双 BibTeX 流程，生成的 `main.pdf` 会保留在工作区供下载提交或继续修改。
-
 ## 论文写作指南
 
 ### 论文封面

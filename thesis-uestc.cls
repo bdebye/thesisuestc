@@ -266,8 +266,8 @@
   }{
     \pdfbookmark{Chinese Abstract}{chineseabstract}
   }
-  \setcounter{pseudopage}{1}
   \chapter*{\heiti 摘\chinesespace 要}
+  \setcounter{pseudopage}{1}
   \fancyhf{}
   \fancyhead[C]{\fontsize{10.5pt}{12.6pt}\selectfont 摘要}
   \fancyfoot[CE,CO]{\fontsize{9pt}{10.8pt}\selectfont\Roman{pseudopage}}
@@ -575,11 +575,11 @@
     \heiti 缩略词 &\heiti 英文全称 &
     \heiti 中文全称 \tabularnewline\endhead}%
   \renewcommand*{\glsgroupheading}[1]{}%
-  \renewcommand{\glossentry}[2]{
+  \renewcommand{\glossentry}[2]{%
     \glsentryitem{##1}\glstarget{##1}{\glossentryname{##1}} &
     \glsentrylong{##1} & \glsentrydesc{##1}\tabularnewline
   }
-  \renewcommand*{\subglossentry}[3]{
+  \renewcommand*{\subglossentry}[3]{%
     \glossentry{##2}{##3}}
 }
 
@@ -592,12 +592,12 @@
 
   \renewcommand*{\glossaryheader}{}%
   \renewcommand*{\glsgroupheading}[1]{}%
-  \renewcommand{\glossentry}[2]{
+  \renewcommand{\glossentry}[2]{%
     \glsentryitem{##1}\glstarget{##1}{\glossentryname{##1}} &
     \ifglshaslong{##1}{\glsentrylong{##1}\ifglshasdesc{##1}{, \glsentrydesc{##1}}{}}
     {\glsentrydesc{##1}} \\
   }
-  \renewcommand*{\subglossentry}[3]{
+  \renewcommand*{\subglossentry}[3]{%
   \glossentry{##2}{##3}}
 }
 
